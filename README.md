@@ -1,45 +1,17 @@
-# Course 3: Connect and Protect — Networks and Network Security
+# Google Cybersecurity Professional Certificate — Notes & Portfolio
 
-> **Google Cybersecurity Professional Certificate (Coursera)**  
-> **Status:** Completed (Modules 1–4)  
-> **Certificate:** https://coursera.org/share/6f86359bdd07bee0e829951050978146
+Personal study notes, cheat sheets, multilingual glossaries (EN / JP / MM), incident reports, and verified certificates from the **Google Cybersecurity Professional Certificate (Coursera)**.
 
----
+## Courses Progress & Certificates
 
-## Course Overview
-
-This repository documents my completed labs, technical notes, multilingual IT security glossary (English / Japanese / Burmese), and portfolio incident report for **Course 3: Connect and Protect: Networks and Network Security**.
-
-### Modules & Verified Assessment Summary
-
-| Module | Topic | Key Focus Areas | Graded Results |
-| :--- | :--- | :--- | :--- |
-| **Module 1** | Network Architecture | LAN/WAN, Hub/Switch/Router/Modem, Cloud & SDN, TCP/IP & OSI Models, IP/MAC Addressing | Practice Quizzes: **100%** · Challenge 1: **100%** |
-| **Module 2** | Network Operations | Network & Wireless Protocols (ARP, DNS, HTTP/S, SSH, SFTP, SNMP, WPA), Firewalls (Stateful/Stateless), VPNs (WireGuard, IPSec), Security Zones, Subnetting/CIDR, Proxy Servers | Practice Quizzes: **100%** · Challenge 2: **85%** |
-| **Module 3** | Secure Against Network Intrusion | DoS/DDoS, ICMP/SYN Flood, Ping of Death, Smurf, `tcpdump` Log Analysis, Active/Passive Packet Sniffing, IP Spoofing, On-Path & Replay Attacks | Activities & Quizzes: **100%** · Challenge 3: **100%** |
-| **Module 4** | Security Hardening | OS Hardening, Brute Force Defense, Network Hardening (Port Filtering, Segmentation, IDS/IPS, SIEM), Cloud Hardening (Shared Responsibility, IAM, Baseline Images, Crypto-Shredding), NIST CSF Incident Response | Activities & Quizzes: **100%** · Challenge 4: **100%** · Portfolio Activity: **100%** |
-
----
-
-## Repository Structure
-
-```text
-├── README.md
-├── certificates/
-│   └── .gitkeep                             # Place Course 3 Certificate PDF here
-├── incident-reports/
-│   └── nist-csf-icmp-dos-incident-report.md # Portfolio Activity: NIST CSF Incident Report
-└── notes/
-    ├── course3-master-cheat-sheet.md        # Modules 1–4 Full Exam & Technical Cheat Sheet
-    └── course3-glossary-en-jp-mm.md         # 69 Official Terms (EN / JP / MM)
-```
-
----
-
-## Core Technical Skills Demonstrated
-
-* **Network Architecture & Protocols:** OSI & TCP/IP models, IPv4/IPv6 addressing, MAC/ARP resolution, CIDR subnetting, TCP vs. UDP, HTTP/HTTPS, DNS, SSH, SFTP, SNMP, IEEE 802.11 & WPA security evolution.
-* **Perimeter Defense & Privacy:** Stateful vs. stateless firewalls, cloud-based firewalls, port filtering, forward/reverse proxy servers, security zones (controlled/uncontrolled), VPN encapsulation (WireGuard & IPSec).
-* **Threat Detection & Packet Analysis:** Identifying DoS/DDoS variants (ICMP flood, SYN flood, Ping of Death, Smurf), interception attacks (active/passive sniffing, IP spoofing, on-path, replay), and interpreting `tcpdump` logs.
-* **System, Network & Cloud Hardening:** Patch management, MFA, Principle of Least Privilege (PoLP), baseline configurations, full-disk encryption, IDS/IPS, SIEM log analysis, shared responsibility model, IAM, and cryptographic erasure.
-* **Incident Response:** Applying the **NIST Cybersecurity Framework (Identify, Protect, Detect, Respond, Recover)** to analyze and remediate a real-world network outage.
+| Course       | Title                                              | Status    | Grade  | Certificate                                                                       | Notes / Folder            |
+| :----------- | :------------------------------------------------- | :-------- | :----- | :-------------------------------------------------------------------------------- | :------------------------ |
+| **Course 1** | Foundations of Cybersecurity                       | Completed | 96.30% | [Verify on Coursera](https://coursera.org/share/9bda72ffae661c4cba3d9996cfe67be6) | [View Notes](./course-1/) |
+| **Course 2** | Play It Safe: Manage Security Risks                | Completed | 93.46% | [Verify on Coursera](https://coursera.org/share/6f4e21155dd04af7c23b8f062804d078) | [View Notes](./course-2/) |
+| **Course 3** | Connect and Protect: Networks and Network Security | Completed | 96.43% | [Verify on Coursera](https://coursera.org/share/6f86359bdd07bee0e829951050978146) | [View Notes](./course-3/) |
+| **Course 4** | Tools of the Trade: Linux and SQL                  | Next Up   | —      | —                                                                                 | [View Notes](./course-4/) |
+| **Course 5** | Assets, Threats, and Vulnerabilities               | Upcoming  | —      | —                                                                                 | [View Notes](./course-5/) |
+| **Course 6** | Sound the Alarm: Detection and Response            | Upcoming  | —      | —                                                                                 | [View Notes](./course-6/) |
+| **Course 7** | Automate Cybersecurity Tasks with Python           | Upcoming  | —      | —                                                                                 | [View Notes](./course-7/) |
+| **Course 8** | Put It to Work: Prepare for Cybersecurity Jobs     | Upcoming  | —      | —                                                                                 | [View Notes](./course-8/) |
+| **Course 9** | Accelerate Your Job Search with AI                 | Upcoming  | —      | —                                                                                 | [View Notes](./course-9/) |
