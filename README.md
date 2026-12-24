@@ -2,7 +2,7 @@
 
 > **Google Cybersecurity Professional Certificate (Coursera)**  
 > **Status:** Completed (Modules 1–4)  
-> **Certificate:** *(Add your Coursera verification link & certificate PDF in `certificates/`)*
+> **Certificate:** https://coursera.org/share/6f86359bdd07bee0e829951050978146
 
 ---
 
